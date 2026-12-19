@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wynik MES w AR</title>
+<title>Wynik MES w AR — projekt_43</title>
 <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
 <style>
   body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f4f4f4; color: #222; }
@@ -26,18 +26,16 @@
 </head>
 <body>
 <header>
-  <!-- E: wpisz własny tytuł i swoje imię i nazwisko -->
-  <h1>TU WPISZ TYTUŁ</h1>
-  <p>Imię Nazwisko · Laboratorium rzeczywistości wirtualnej i rozszerzonej</p>
+  <h1>Analiza MES i wizualizacja AR — belka utwierdzona obustronnie</h1>
+  <p>Damian Sonka · Album: 185302 · Wariant: projekt_43 · Laboratorium rzeczywistości wirtualnej i rozszerzonej</p>
 </header>
 <main>
 
-  <h2>Model 1 — naprężenia</h2>
-  <!-- C: src = wynik_02.glb;  F: zmień na wynik_03_scena.glb -->
+  <h2>Model 1 — naprężenia (scena z utwierdzeniem i obciążeniem)</h2>
   <model-viewer
-    src="zal.glb"
-    ios-src="wynik_02.usdz"
-    alt="Belka wspornikowa z mapą naprężeń von Misesa"
+    src="zal_scena.glb"
+    ios-src="projekt_43.usdz"
+    alt="Belka utwierdzona obustronnie z mapą naprężeń von Misesa"
     ar
     ar-modes="scene-viewer quick-look webxr"
     ar-scale="fixed"
@@ -47,28 +45,25 @@
     camera-orbit="35deg 70deg auto">
     <button slot="ar-button" class="btn">Zobacz w AR na stole</button>
 
-    <!-- Dla chętnych: hotspot przy maksimum naprężeń. Usuń dwie linie z wykrzyknikami (otwierającą i zamykającą).
-    <button class="hotspot" slot="hotspot-max" data-position="0.002 0.010 -0.005" data-normal="0 1 0">
-      <div class="hotspot-label">Maks. 288 MPa</div>
+    <!-- Na ocenę 5,0: wpisz tu współrzędne (x z -y) z Blendera oraz wartość maksimum z legenda_43.png -->
+    <button class="hotspot" slot="hotspot-max" data-position="0.000 0.014 -0.005" data-normal="0 1 0">
+      <div class="hotspot-label">Maks. XXX MPa</div>
     </button>
-    -->
   </model-viewer>
 
-  <div class="legend"><img src="legenda.png" alt="Legenda: skala kolorów naprężeń von Misesa"></div>
+  <div class="legend"><img src="legenda_43.png" alt="Legenda: skala kolorów naprężeń von Misesa"></div>
 
-  <!-- E: napisz dwa-trzy zdania własnymi słowami -->
   <div class="info">
-    <b>Co oglądasz:</b> TU WPISZ — jaka belka, jak jest utwierdzona i obciążona, co oznaczają kolory.
+    <b>Co oglądasz:</b> Belka stalowa (stal S235) o wymiarach 140 × 10 × 14 mm, utwierdzona obustronnie (przy x = 0 oraz x = 140 mm) i obciążona siłą ciągłą F = 5000 N (łącznie, rozłożoną na górnej powierzchni). Kolory przedstawiają rozkład naprężeń zredukowanych von Misesa — od niebieskiego (najmniejsze naprężenia) do czerwonego (maksimum).
   </div>
   <div class="info">
-    <b>Gdzie jest maksimum i dlaczego:</b> TU WPISZ.
+    <b>Gdzie jest maksimum i dlaczego:</b> Maksymalne naprężenia występują przy utwierdzeniach (przy obu ścianach, przy x = 0 i x = L, na górnej i dolnej krawędzi belki). Ponieważ belka jest utwierdzona obustronnie i obciążona równomiernie na całej długości, właśnie w przekrojach utwierdzonych powstaje największy co do wartości bezwzględnej moment gnący.
   </div>
 
-  <h2>Model 2 — animacja ugięcia (przemieszczenia ×10)</h2>
-  <!-- G: wgraj wynik_04_animacja.glb; do tego czasu to pole jest puste -->
+  <h2>Model 2 — animacja ugięcia (przemieszczenia ×100)</h2>
   <model-viewer
-    src="wynik_04_animacja.glb"
-    alt="Animacja ugięcia belki wspornikowej"
+    src="zal_animacja.glb"
+    alt="Animacja ugięcia belki utwierdzonej obustronnie"
     ar
     ar-modes="scene-viewer webxr quick-look"
     ar-scale="fixed"
